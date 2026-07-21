@@ -1,0 +1,7 @@
+app:
+  ilink:
+    enabled: false
+spring:
+  ai:
+    openai:
+      api-key: sk-dnpqrnugotaqtsstdgxykuqdtfvlrznmfsnspxgnusczatka
