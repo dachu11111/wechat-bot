@@ -3,3 +3,8 @@ app:
     key: ${TIANAPI_KEY:""}
   book:
     douban-api-key: 0ac44ae016490db2204ce0a042db2916
+  github:
+    enabled: true
+    api-base: "https://api.github.com"
+    token: ${GITHUB_TOKEN:""}
+    trending-api-url: "https://github-trending-api.vercel.app"
